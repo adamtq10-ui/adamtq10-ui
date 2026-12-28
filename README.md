@@ -34,7 +34,7 @@ I am a second-year web development student at Ecole eWA (Advanced Web School), p
 
 ### 📫 Let's Connect
 
-* **LinkedIn:** (https://www.linkedin.com/in/adam-taoufiq-b6ab94398)
+* **LinkedIn:** (www.linkedin.com/in/adam-taoufiq-dev)
 * **Email:** (mailto:adamtq10@gmail.com)
 * **GitHub:** (https://github.com/adamtq10-ui)
 
